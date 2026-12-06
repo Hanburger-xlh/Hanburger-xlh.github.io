@@ -1,8 +1,41 @@
 {
   "source": "bilibili",
-  "updatedAt": "2026-12-05T23:35:15.477Z",
+  "updatedAt": "2026-12-06T23:31:52.398Z",
   "note": "由 .github/scripts/crawl-bili.js 通过 GitHub Actions 每小时自动生成，勿手工编辑。",
   "items": [
+    {
+      "id": "1278729362398511109",
+      "uid": "2127596945",
+      "author": "KARDS官方",
+      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
+      "kind": "动态·图文",
+      "text": "​冬季版本“战火号召”新卡预览",
+      "cover": "bili-img/cover/496d19d9f344109d.webp",
+      "url": "https://t.bilibili.com/1278729362398511109",
+      "ts": "1796565780"
+    },
+    {
+      "id": "1278684696915476487",
+      "uid": "2127596945",
+      "author": "KARDS官方",
+      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
+      "kind": "动态",
+      "text": "感谢@神奇的大智 带来的新卡预览[超辉夜姬表情包_加油]",
+      "cover": "",
+      "url": "https://t.bilibili.com/1278684696915476487",
+      "ts": "1796555381"
+    },
+    {
+      "id": "1278682203645018153",
+      "uid": "2127596945",
+      "author": "KARDS官方",
+      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
+      "kind": "动态·图文",
+      "text": "​冬季版本“战火号召”新卡预览",
+      "cover": "bili-img/cover/d7cd38b10086902e.webp",
+      "url": "https://t.bilibili.com/1278682203645018153",
+      "ts": "1796554800"
+    },
     {
       "id": "1278325139397672962",
       "uid": "2127596945",
@@ -572,28 +605,6 @@
       "ts": "1795678766"
     },
     {
-      "id": "1274612801581613094",
-      "uid": "2127596945",
-      "author": "KARDS官方",
-      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
-      "kind": "动态",
-      "text": "感谢@阿汤哥Dy4带来的今日新卡预览",
-      "cover": "",
-      "url": "https://t.bilibili.com/1274612801581613094",
-      "ts": "1795607319"
-    },
-    {
-      "id": "1274600286058446866",
-      "uid": "2127596945",
-      "author": "KARDS官方",
-      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
-      "kind": "动态·图文",
-      "text": "KARDS 战火号召 2026年12月平衡性调整",
-      "cover": "bili-img/cover/0a88028a8b049ed5.webp",
-      "url": "https://t.bilibili.com/1274600286058446866",
-      "ts": "1795604405"
-    },
-    {
       "id": "1274569342962368548",
       "uid": "373076765",
       "author": "TYLOO电子竞技俱乐部",
@@ -602,17 +613,6 @@
       "text": "【杭州西湖TYLOO电子竞技俱乐部CS2分部人员变动公告】\n\n经俱乐部与选手充分沟通协商，杭州西湖TYLOO电子竞技俱乐部CS2分部选手 Moseyuh 即日起调整至替补名单。\n\n感谢 Moseyuh 一直以来为队伍付出的努力。后续首发阵容安排，请关注杭州西湖TYLOO电子竞技俱乐部官方通知。",
       "cover": "",
       "url": "https://t.bilibili.com/1274569342962368548",
-      "ts": "1795597200"
-    },
-    {
-      "id": "1274569343001165828",
-      "uid": "2127596945",
-      "author": "KARDS官方",
-      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
-      "kind": "动态·图文",
-      "text": "​本周创作宴席已部署",
-      "cover": "bili-img/cover/d70719713120c211.webp",
-      "url": "https://t.bilibili.com/1274569343001165828",
       "ts": "1795597200"
     },
     {
