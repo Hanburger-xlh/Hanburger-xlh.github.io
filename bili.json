@@ -1,8 +1,54 @@
 {
   "source": "bilibili",
-  "updatedAt": "2026-12-06T23:31:52.398Z",
+  "updatedAt": "2026-12-07T23:32:42.448Z",
   "note": "由 .github/scripts/crawl-bili.js 通过 GitHub Actions 每小时自动生成，勿手工编辑。",
   "items": [
+    {
+      "id": "1279037923585425417",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "「杭州西湖 TYLOO CS2 分部赛事预告」\n\n🔴ESL Challenger League Season 52 Asia-Pacific\n\n🔴2026 年 12月 8 日 22:00 BO3\n\n🔴杭州西湖 TYLOO vs Avengers\n\n",
+      "cover": "bili-img/cover/fa1d971a4430b8f4.webp",
+      "url": "https://t.bilibili.com/1279037923585425417",
+      "ts": "1796637623"
+    },
+    {
+      "id": "1278971785391374377",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "🔥TYLOO粉丝DEMO征集活动｜第二期开启！\n\n看视频猜段位等你来投稿！\n\n无论是幽默时刻还是高光对局，都欢迎大家踊跃参与哦！\n\n🕐活动时间:2026.12.7-2026.12.20\n📫投稿邮箱:tyloogogo@163.com\n🔺邮件标题:\n【看视频猜段位】+【视频段位】+【5e平台】+【是否需要模糊ID】(只接受5e平台的投稿)\n例如:【看视频猜段位】【2000】【5e】【模糊ID】\n🔺视频文件:\n以附件形式上传(尽量保证文件大小在500M内)\n🔺视频内容：\n电脑录制，保证有【完整的一回合】内容而非击杀集锦\n⚠️重要告示:不接受炸鱼等恶意行为的投稿!\n\n\n",
+      "cover": "bili-img/cover/62edc962cdb0d203.webp",
+      "url": "https://t.bilibili.com/1278971785391374377",
+      "ts": "1796622224"
+    },
+    {
+      "id": "1278784473275564054",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·视频",
+      "text": "赛场风云禄｜新阵聚力 旗开得胜【ECL vs Kaleido】",
+      "cover": "bili-img/cover/66eefbc5c13d0933.webp",
+      "url": "https://t.bilibili.com/1278784473275564054",
+      "ts": "1796578612",
+      "bvid": "BV1aqCGzmE1f",
+      "durSec": 38
+    },
+    {
+      "id": "1278757496570249238",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "「杭州西湖 TYLOO CS2 分部赛果」\n\n✨ESL Challenger League Season 52 Asia-Pacific\n\n✨MAP  ANUBIS/CACHE｜ BO3\n\n✨杭州西湖 TYLOO 2:0 Kaleido\n\n",
+      "cover": "bili-img/cover/032e3c3154dc8f70.webp",
+      "url": "https://t.bilibili.com/1278757496570249238",
+      "ts": "1796572331"
+    },
     {
       "id": "1278729362398511109",
       "uid": "2127596945",
@@ -48,6 +94,17 @@
       "ts": "1796471665"
     },
     {
+      "id": "1278319968269631497",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "「杭州西湖 TYLOO CS2 分部赛事预告」\n\n🔴ESL Challenger League Season 52 Asia-Pacific\n\n🔴2026 年 12月 6 日 22:00 BO3\n\n🔴杭州西湖 TYLOO vs Kaleido\n\n",
+      "cover": "bili-img/cover/de9d8c582b0929b8.webp",
+      "url": "https://t.bilibili.com/1278319968269631497",
+      "ts": "1796470461"
+    },
+    {
       "id": "1278311118474838040",
       "uid": "2127596945",
       "author": "KARDS官方",
@@ -57,6 +114,17 @@
       "cover": "bili-img/cover/1cf3c54ae83f1859.webp",
       "url": "https://t.bilibili.com/1278311118474838040",
       "ts": "1796468400"
+    },
+    {
+      "id": "1278295656638709801",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "【📷1204活动返图】2026年度中国电竞产业年会表演赛\n\n与新老好友齐聚的一天！\n大家都玩得很开心[打call]\n",
+      "cover": "bili-img/cover/7c15ec1ff6d90998.webp",
+      "url": "https://t.bilibili.com/1278295656638709801",
+      "ts": "1796464800"
     },
     {
       "id": "1278205468751167576",
@@ -81,6 +149,19 @@
       "ts": "1796443756",
       "bvid": "BV1zDkaz2Eyc",
       "durSec": 143
+    },
+    {
+      "id": "1278202913217314841",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·视频",
+      "text": "LAMZU x TYLOO 联名鼠标开箱视频 | CS2",
+      "cover": "bili-img/cover/1900daa6fdeca1fe.webp",
+      "url": "https://t.bilibili.com/1278202913217314841",
+      "ts": "1796443207",
+      "bvid": "BV1L81iztEUr",
+      "durSec": 124
     },
     {
       "id": "1278201607591297032",
@@ -138,6 +219,28 @@
       "ts": "1796439603"
     },
     {
+      "id": "1277994160633151497",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态",
+      "text": "因Nas战队弃权，我方判胜。",
+      "cover": "",
+      "url": "https://t.bilibili.com/1277994160633151497",
+      "ts": "1796394603"
+    },
+    {
+      "id": "1277964907635015685",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "【📷12.04官方返图】2026年度中国电竞产业年会表演赛\n\n聚产业之力，竞时代之彩✨ \nTYLOO无畏契约分部非常荣幸能受邀出席2026年度中国电竞产业年会，参加本次电竞表演赛。\n很开心有机会与行业同仁齐聚交流，以赛场为载体，展现新时代电子竞技从业者风采。\n\n\n",
+      "cover": "bili-img/cover/ff9f033fe98496d9.webp",
+      "url": "https://t.bilibili.com/1277964907635015685",
+      "ts": "1796387792"
+    },
+    {
       "id": "1277940082718801961",
       "uid": "2127596945",
       "author": "KARDS官方",
@@ -162,6 +265,17 @@
       "ts": "1796382000"
     },
     {
+      "id": "1277890789353979904",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态",
+      "text": "匣启锋现，利剑出鞘。超高清的LAMZU x TYLOO联名款鼠标开箱来啦~[2025布达佩斯Major TYLOO收藏集_满意]",
+      "cover": "",
+      "url": "https://t.bilibili.com/1277890789353979904",
+      "ts": "1796370535"
+    },
+    {
       "id": "1277839531080417317",
       "uid": "1636034895",
       "author": "绝区零",
@@ -182,6 +296,30 @@
       "cover": "bili-img/cover/b67154182c8411c4.webp",
       "url": "https://t.bilibili.com/1277831866709180464",
       "ts": "1796356816"
+    },
+    {
+      "id": "1277831862395338773",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·视频",
+      "text": "【TYLOO CS2青训计划】",
+      "cover": "bili-img/cover/3e38b55119b252df.webp",
+      "url": "https://t.bilibili.com/1277831862395338773",
+      "ts": "1796356815",
+      "bvid": "BV1kEk6z6EvD",
+      "durSec": 212
+    },
+    {
+      "id": "1277825076377419783",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "「杭州西湖 TYLOO CS2 分部赛事预告」\n\n🔴ESL Challenger League Season 52 Asia-Pacific\n\n🔴2026 年 12月 4 日 22:00 BO3\n\n🔴杭州西湖 TYLOO vs Nas\n\n\n\n\n",
+      "cover": "bili-img/cover/c8d0b97997f98548.webp",
+      "url": "https://t.bilibili.com/1277825076377419783",
+      "ts": "1796355235"
     },
     {
       "id": "1277820214482829317",
@@ -594,39 +732,6 @@
       "ts": "1795690800"
     },
     {
-      "id": "1274919664134127623",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "2026年也快到尾声啦，我们CS2分部一年一度的AMA（Ask Me Anything）问题征集又开始咯~\n\n从游戏设置到日常训练，赛场内外的一切都可以提问！欢迎粉丝朋友们在评论区留下你们的问题~[2025布达佩斯Major TYLOO收藏集_记笔记]",
-      "cover": "",
-      "url": "https://t.bilibili.com/1274919664134127623",
-      "ts": "1795678766"
-    },
-    {
-      "id": "1274569342962368548",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "【杭州西湖TYLOO电子竞技俱乐部CS2分部人员变动公告】\n\n经俱乐部与选手充分沟通协商，杭州西湖TYLOO电子竞技俱乐部CS2分部选手 Moseyuh 即日起调整至替补名单。\n\n感谢 Moseyuh 一直以来为队伍付出的努力。后续首发阵容安排，请关注杭州西湖TYLOO电子竞技俱乐部官方通知。",
-      "cover": "",
-      "url": "https://t.bilibili.com/1274569342962368548",
-      "ts": "1795597200"
-    },
-    {
-      "id": "1274538419225100297",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "PSYCHE GEAR蝶溯携手天禄！\n联名鼠标垫礼盒来啦，每套包含盲盒选手娃娃（12cm）、5张小卡、5个吧唧、一张五人合照[星星眼]\n",
-      "cover": "bili-img/cover/0fba626d5f1269bf.webp",
-      "url": "https://t.bilibili.com/1274538419225100297",
-      "ts": "1795590000"
-    },
-    {
       "id": "1274492033569914949",
       "uid": "1340190821",
       "author": "崩坏星穹铁道",
@@ -671,19 +776,6 @@
       "ts": "1795173302"
     },
     {
-      "id": "1272373809403396165",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "TYL.Erv开箱测试蝶溯零速鼠标垫！",
-      "cover": "bili-img/cover/55ab127cda2495fe.webp",
-      "url": "https://t.bilibili.com/1272373809403396165",
-      "ts": "1795086013",
-      "bvid": "BV17Dst6uEVn",
-      "durSec": 68
-    },
-    {
       "id": "1272313722814070793",
       "uid": "1340190821",
       "author": "崩坏星穹铁道",
@@ -693,19 +785,6 @@
       "cover": "",
       "url": "https://t.bilibili.com/1272313722814070793",
       "ts": "1795072023"
-    },
-    {
-      "id": "1271948410036944901",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "【赛事语禄集】IEM北京 2026 赛事语音",
-      "cover": "bili-img/cover/f9a02003423f750b.webp",
-      "url": "https://t.bilibili.com/1271948410036944901",
-      "ts": "1794986967",
-      "bvid": "BV18zsm6EE2G",
-      "durSec": 439
     },
     {
       "id": "1271942641933615124",
@@ -851,19 +930,6 @@
       "ts": "1794560400"
     },
     {
-      "id": "1270116116863123458",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "正在记禄📝 | TYLOO CS2 IEM北京 VLOG",
-      "cover": "bili-img/cover/c03400a4c92dede5.webp",
-      "url": "https://t.bilibili.com/1270116116863123458",
-      "ts": "1794560353",
-      "bvid": "BV1S9Wi6LELK",
-      "durSec": 954
-    },
-    {
       "id": "1270087246135951379",
       "uid": "1340190821",
       "author": "崩坏星穹铁道",
@@ -897,32 +963,6 @@
       "ts": "1794553625"
     },
     {
-      "id": "1269695450609352729",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "属于TYLOO的【硬核】时刻！【📹TYLOO卓威硬核玩家日vlog】",
-      "cover": "bili-img/cover/8f60ef544eb499a8.webp",
-      "url": "https://t.bilibili.com/1269695450609352729",
-      "ts": "1794462409",
-      "bvid": "BV1QJW96aEC5",
-      "durSec": 181
-    },
-    {
-      "id": "1268619587036905491",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "禄戏厅🕹| 看demo猜段位 😏【CS2】",
-      "cover": "bili-img/cover/adf888ce54927088.webp",
-      "url": "https://t.bilibili.com/1268619587036905491",
-      "ts": "1794211915",
-      "bvid": "BV15uWb6AEa1",
-      "durSec": 644
-    },
-    {
       "id": "1267550196030504978",
       "uid": "414149787",
       "author": "Phigros官方",
@@ -945,17 +985,6 @@
       "ts": "1793956508"
     },
     {
-      "id": "1266695991449354240",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "「杭州西湖 TYLOO CS2 分部赛果」\n\n✨IEM Beijing 2026\n\n✨MAP  MIRAGE/ANUBIS｜ BO3\n\n✨杭州西湖 TYLOO 0:2 Liquid\n",
-      "cover": "bili-img/cover/625759548bb52b11.webp",
-      "url": "https://t.bilibili.com/1266695991449354240",
-      "ts": "1793764043"
-    },
-    {
       "id": "1266692688639426564",
       "uid": "414149787",
       "author": "Phigros官方",
@@ -965,41 +994,6 @@
       "cover": "bili-img/cover/3f7c924589af3efe.webp",
       "url": "https://t.bilibili.com/1266692688639426564",
       "ts": "1793763274"
-    },
-    {
-      "id": "1266665548769394704",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "正在记禄📝｜赛前准备 【20261104】 \n\n选手们已经准备就绪，比赛加油！\n",
-      "cover": "bili-img/cover/e01a949c1dfe3619.webp",
-      "url": "https://t.bilibili.com/1266665548769394704",
-      "ts": "1793756955"
-    },
-    {
-      "id": "1266512089556451347",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "「杭州西湖 TYLOO CS2 分部赛事预告」\n\n🔴IEM Beijing 2026\n\n🔴2026 年 11月 4 日 10:00 BO3\n\n🔴杭州西湖 TYLOO vs Liquid\n",
-      "cover": "bili-img/cover/e4edd3e5a944dd30.webp",
-      "url": "https://t.bilibili.com/1266512089556451347",
-      "ts": "1793721225"
-    },
-    {
-      "id": "1266408336004218887",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "赛场风云禄｜再战9z 火力全开【IEM Beijing 2026】",
-      "cover": "bili-img/cover/367096c946a75210.webp",
-      "url": "https://t.bilibili.com/1266408336004218887",
-      "ts": "1793697068",
-      "bvid": "BV1ij4g6xEr3",
-      "durSec": 104
     },
     {
       "id": "1265585989416386597",
