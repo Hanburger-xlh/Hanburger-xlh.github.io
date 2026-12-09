@@ -1,8 +1,58 @@
 {
   "source": "bilibili",
-  "updatedAt": "2026-12-08T23:34:11.778Z",
+  "updatedAt": "2026-12-09T23:35:15.303Z",
   "note": "由 .github/scripts/crawl-bili.js 通过 GitHub Actions 每小时自动生成，勿手工编辑。",
   "items": [
+    {
+      "id": "1279745502267572242",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·视频",
+      "text": "正在记禄📝｜Zero赛后说🎤",
+      "cover": "bili-img/cover/bd96dccdb1832c52.webp",
+      "url": "https://t.bilibili.com/1279745502267572242",
+      "ts": "1796802369",
+      "bvid": "BV1J2CizfEac",
+      "durSec": 33
+    },
+    {
+      "id": "1279514493189095426",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·视频",
+      "text": "赛场风云禄｜力克对手 剑指终局【ECL vs Avengers】",
+      "cover": "bili-img/cover/61405675e2f530ea.webp",
+      "url": "https://t.bilibili.com/1279514493189095426",
+      "ts": "1796748583",
+      "bvid": "BV1KZCtzJER4",
+      "durSec": 31
+    },
+    {
+      "id": "1279502415689678855",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "「杭州西湖 TYLOO CS2 分部赛果」\n\n✨ESL Challenger League Season 52 Asia-Pacific\n\n✨MAP  MIRAGE/ANUBIS｜ BO3\n\n✨杭州西湖 TYLOO 2:0 Avengers\n\n\n",
+      "cover": "bili-img/cover/da126d6c2b198e8b.webp",
+      "url": "https://t.bilibili.com/1279502415689678855",
+      "ts": "1796745771"
+    },
+    {
+      "id": "1279390703634350080",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·视频",
+      "text": "正在记禄📝｜TYLOO L1haNg 赛后首访🎤",
+      "cover": "bili-img/cover/948f8f93fd51a371.webp",
+      "url": "https://t.bilibili.com/1279390703634350080",
+      "ts": "1796719761",
+      "bvid": "BV1EWCczZEn1",
+      "durSec": 33
+    },
     {
       "id": "1279316258935799812",
       "uid": "1636034895",
@@ -629,19 +679,6 @@
       "durSec": 849
     },
     {
-      "id": "1275383812647288835",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "【TYLOO无畏契约】一些些联名鼠标垫开箱花絮",
-      "cover": "bili-img/cover/bc7b9465aaf33bf4.webp",
-      "url": "https://t.bilibili.com/1275383812647288835",
-      "ts": "1795786834",
-      "bvid": "BV1Xw1bzYEHZ",
-      "durSec": 47
-    },
-    {
       "id": "1275349319751303177",
       "uid": "2127596945",
       "author": "KARDS官方",
@@ -675,41 +712,6 @@
       "cover": "",
       "url": "https://t.bilibili.com/1275282404212211721",
       "ts": "1795763223"
-    },
-    {
-      "id": "1275239514669842439",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "正在记禄📝｜TYLOO. L1haNg 入队采访🎤",
-      "cover": "bili-img/cover/9c975054c8784df4.webp",
-      "url": "https://t.bilibili.com/1275239514669842439",
-      "ts": "1795753237",
-      "bvid": "BV1TTyrzREC8",
-      "durSec": 46
-    },
-    {
-      "id": "1275239312750805026",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "【杭州西湖TYLOO电子竞技俱乐部CS2分部人员变动公告】\n\n我们很高兴地宣布，前 Rare Atom 选手 L1haNg（李宜航） 即日起加入杭州西湖TYLOO电子竞技俱乐部CS2分部，开启试训。\n\n我们期待 L1haNg 在试训期间与队伍充分磨合、彼此了解，也期待这次尝试为队伍带来新的活力。\n\n欢迎 L1haNg 来到杭州西湖TYLOO电子竞技俱乐部。试训及后续安排，请关注俱乐部官方通知。\n\n\n\n\n",
-      "cover": "bili-img/cover/67247c123d47027c.webp",
-      "url": "https://t.bilibili.com/1275239312750805026",
-      "ts": "1795753190"
-    },
-    {
-      "id": "1275218742010183688",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "聚产业之力，竞时代之彩✨ \nTYLOO无畏契约分部将受邀参加2026年度中国电竞产业年会电竞表演赛\n📅时间：2026年12月4日17:40 \n📍地点：北京石景山首钢园香格里拉酒店5楼群明生辉厅\n",
-      "cover": "bili-img/cover/b4a04ebd0aa3d3e9.webp",
-      "url": "https://t.bilibili.com/1275218742010183688",
-      "ts": "1795748400"
     },
     {
       "id": "1274979132235579397",
