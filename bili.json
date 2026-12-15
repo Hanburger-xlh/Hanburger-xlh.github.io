@@ -1,8 +1,76 @@
 {
   "source": "bilibili",
-  "updatedAt": "2026-12-15T01:06:22.542Z",
+  "updatedAt": "2026-12-15T23:32:49.141Z",
   "note": "由 .github/scripts/crawl-bili.js 通过 GitHub Actions 每小时自动生成，勿手工编辑。",
   "items": [
+    {
+      "id": "1282081985958772743",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·视频",
+      "text": "赛场风云禄｜精准锁敌 暴力输出【ECL vs MARKandLARRY】",
+      "cover": "bili-img/cover/8d7a7628420f172c.webp",
+      "url": "https://t.bilibili.com/1282081985958772743",
+      "ts": "1797346374",
+      "bvid": "BV1dCUMzREUW",
+      "durSec": 60
+    },
+    {
+      "id": "1282035518715985969",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "「杭州西湖 TYLOO CS2 分部赛果」\n\n✨ESL Challenger League Season 52 Asia-Pacific Finals\n\n✨MAP  CACHE/MIRAGE｜ BO3\n\n✨杭州西湖 TYLOO 2:0 MARKandLARRY\n",
+      "cover": "bili-img/cover/46bc560f34e230e9.webp",
+      "url": "https://t.bilibili.com/1282035518715985969",
+      "ts": "1797335555"
+    },
+    {
+      "id": "1281928402237915143",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "正在记禄📝｜媒体日拍摄 【20261214】 \n\n好久没和大家在上海见面啦，也是进行了一番忙碌的拍摄🎬\n最近赛事密集，还请大家多多支持我们天禄！ [大笑]\n",
+      "cover": "bili-img/cover/72c3967c05ccc4d3.webp",
+      "url": "https://t.bilibili.com/1281928402237915143",
+      "ts": "1797310615"
+    },
+    {
+      "id": "1281921468009021448",
+      "uid": "1636034895",
+      "author": "绝区零",
+      "avatar": "bili-img/avatar/97329efbfc6004aa.webp",
+      "kind": "动态·图文",
+      "text": "#绝区零# #绝区零耀嘉音#\n《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台\n \n听尽了过去多少往昔，一再被揭起。\n \n亲爱的绳匠，《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台。\n欢迎绳匠复制下方链接前往收听，\nQQ音乐：https://i.y.qq.com/v8/playsong.html?songid=756075416&source=yqq&ADTAG=hz_wb_sf&channelId=10081987\n酷狗音乐：https://m3ws.kugou.com/mixsong/gl5umh48.html\n酷我音乐：https://www.kuwo.cn/play_detail/683394068\n   \n—— 欢迎来到新艾利都！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210\n",
+      "cover": "bili-img/cover/b8ee969e04ffb087.webp",
+      "url": "https://t.bilibili.com/1281921468009021448",
+      "ts": "1797309000"
+    },
+    {
+      "id": "1281913737075228678",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "祝Mercury选手生日快乐！\n\n新岁愿你锋芒不减，步履坚定；所向皆有回响，所行皆有收获。幸福快乐，岁岁安康！\n",
+      "cover": "bili-img/cover/bf97688385bda38f.webp",
+      "url": "https://t.bilibili.com/1281913737075228678",
+      "ts": "1797307200"
+    },
+    {
+      "id": "1281898285889486912",
+      "uid": "1636034895",
+      "author": "绝区零",
+      "avatar": "bili-img/avatar/97329efbfc6004aa.webp",
+      "kind": "动态",
+      "text": "恭喜@想娶坤坤@bili_42226366666@忘川归途已陌路等10位同学中奖，已私信通知，详情请点击抽奖查看。",
+      "cover": "",
+      "url": "https://t.bilibili.com/1281898285889486912",
+      "ts": "1797303603"
+    },
     {
       "id": "1281605476512956424",
       "uid": "373076765",
@@ -848,17 +916,6 @@
       "ts": "1796440503"
     },
     {
-      "id": "1278187434168811669",
-      "uid": "1636034895",
-      "author": "绝区零",
-      "avatar": "bili-img/avatar/97329efbfc6004aa.webp",
-      "kind": "动态",
-      "text": "恭喜@鱼喵咪唉@浅岛夜不宁@凌ling_01231等10位同学中奖，已私信通知，详情请点击抽奖查看。",
-      "cover": "",
-      "url": "https://t.bilibili.com/1278187434168811669",
-      "ts": "1796439603"
-    },
-    {
       "id": "1277994160633151497",
       "uid": "373076765",
       "author": "TYLOO电子竞技俱乐部",
@@ -868,17 +925,6 @@
       "cover": "",
       "url": "https://t.bilibili.com/1277994160633151497",
       "ts": "1796394603"
-    },
-    {
-      "id": "1277964907635015685",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "【📷12.04官方返图】2026年度中国电竞产业年会表演赛\n\n聚产业之力，竞时代之彩✨ \nTYLOO无畏契约分部非常荣幸能受邀出席2026年度中国电竞产业年会，参加本次电竞表演赛。\n很开心有机会与行业同仁齐聚交流，以赛场为载体，展现新时代电子竞技从业者风采。\n\n\n",
-      "cover": "bili-img/cover/ff9f033fe98496d9.webp",
-      "url": "https://t.bilibili.com/1277964907635015685",
-      "ts": "1796387792"
     },
     {
       "id": "1277940082718801961",
@@ -903,52 +949,6 @@
       "cover": "bili-img/cover/f3921fb285f74168.webp",
       "url": "https://t.bilibili.com/1277940033319337986",
       "ts": "1796382000"
-    },
-    {
-      "id": "1277890789353979904",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态",
-      "text": "匣启锋现，利剑出鞘。超高清的LAMZU x TYLOO联名款鼠标开箱来啦~[2025布达佩斯Major TYLOO收藏集_满意]",
-      "cover": "",
-      "url": "https://t.bilibili.com/1277890789353979904",
-      "ts": "1796370535"
-    },
-    {
-      "id": "1277839531080417317",
-      "uid": "1636034895",
-      "author": "绝区零",
-      "avatar": "bili-img/avatar/97329efbfc6004aa.webp",
-      "kind": "动态·图文",
-      "text": "#绝区零# #长日终尽# \n《绝区零》3.4版本角色头像\n \n感谢绳匠们对3.4版本「长日终尽」的支持！\n挽昼&知更鸟&卡芙卡的头像现已公开，欢迎绳匠们使用~ \n\n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210\n",
-      "cover": "bili-img/cover/cd7bc391c3b5a24c.webp",
-      "url": "https://t.bilibili.com/1277839531080417317",
-      "ts": "1796358600"
-    },
-    {
-      "id": "1277831862395338773",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "【TYLOO CS2青训计划】",
-      "cover": "bili-img/cover/3e38b55119b252df.webp",
-      "url": "https://t.bilibili.com/1277831862395338773",
-      "ts": "1796356815",
-      "bvid": "BV1kEk6z6EvD",
-      "durSec": 212
-    },
-    {
-      "id": "1277825076377419783",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "「杭州西湖 TYLOO CS2 分部赛事预告」\n\n🔴ESL Challenger League Season 52 Asia-Pacific\n\n🔴2026 年 12月 4 日 22:00 BO3\n\n🔴杭州西湖 TYLOO vs Nas\n\n\n\n\n",
-      "cover": "bili-img/cover/c8d0b97997f98548.webp",
-      "url": "https://t.bilibili.com/1277825076377419783",
-      "ts": "1796355235"
     },
     {
       "id": "1277568948130283521",
