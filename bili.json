@@ -1,8 +1,19 @@
 {
   "source": "bilibili",
-  "updatedAt": "2026-12-18T23:30:11.946Z",
+  "updatedAt": "2026-12-19T23:31:02.118Z",
   "note": "由 .github/scripts/crawl-bili.js 通过 GitHub Actions 每小时自动生成，勿手工编辑。",
   "items": [
+    {
+      "id": "1283398084225662981",
+      "uid": "2127596945",
+      "author": "KARDS官方",
+      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
+      "kind": "动态·图文",
+      "text": "KARDS x 闪魂 官方集换式收藏卡牌正式公布！第一弹预计于 2027 年春季发售",
+      "cover": "bili-img/cover/56a55a9f2db1116f.webp",
+      "url": "https://t.bilibili.com/1283398084225662981",
+      "ts": "1797652802"
+    },
     {
       "id": "1283214096358965300",
       "uid": "373076765",
@@ -899,17 +910,6 @@
       "cover": "",
       "url": "https://t.bilibili.com/1278558523609841776",
       "ts": "1796526004"
-    },
-    {
-      "id": "1278325139397672962",
-      "uid": "2127596945",
-      "author": "KARDS官方",
-      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
-      "kind": "动态",
-      "text": "感谢@摸鱼的游戏 带来的今日新卡预览",
-      "cover": "",
-      "url": "https://t.bilibili.com/1278325139397672962",
-      "ts": "1796471665"
     },
     {
       "id": "1278205468751167576",
