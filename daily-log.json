@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-24T23:16:52.489Z",
+  "updatedAt": "2026-12-25T12:05:41.536Z",
   "keepDays": 30,
   "logs": [
     {
       "date": "2026-12-25",
-      "success": 0,
-      "fail": 4,
+      "success": 4,
+      "fail": 0,
       "accounts": [
         {
           "uid": "109***660",
-          "ok": false,
+          "ok": true,
           "start": "2026-12-24T23:04:49.000Z",
-          "durSec": 43
+          "durSec": 868
         },
         {
           "uid": "109***350",
-          "ok": false,
+          "ok": true,
           "start": "2026-12-24T23:05:49.000Z",
-          "durSec": 43
+          "durSec": 634
         },
         {
           "uid": "122***671",
-          "ok": false,
+          "ok": true,
           "start": "2026-12-24T23:06:42.000Z",
-          "durSec": 44
+          "durSec": 505
         },
         {
           "uid": "144***532",
-          "ok": false,
+          "ok": true,
           "start": "2026-12-24T23:07:36.000Z",
-          "durSec": 43
+          "durSec": 450
         }
       ]
     },

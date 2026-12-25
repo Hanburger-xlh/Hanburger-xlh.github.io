@@ -1,8 +1,56 @@
 {
   "source": "bilibili",
-  "updatedAt": "2026-12-24T23:12:08.370Z",
+  "updatedAt": "2026-12-25T12:05:25.726Z",
   "note": "由 .github/scripts/crawl-bili.js 通过 GitHub Actions 每小时自动生成，勿手工编辑。",
   "items": [
+    {
+      "id": "1285743917996703768",
+      "uid": "2127596945",
+      "author": "KARDS官方",
+      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
+      "kind": "动态·视频",
+      "text": "史上最强圣诞老人 VS 现代最强五星上将 | 冰岛 · 圣诞特别剪辑版【KARDS】",
+      "cover": "bili-img/cover/2182ca4c6615d365.webp",
+      "url": "https://t.bilibili.com/1285743917996703768",
+      "ts": "1798198984",
+      "bvid": "BV1WiSuzVE68",
+      "durSec": 60
+    },
+    {
+      "id": "1285701898212474886",
+      "uid": "414149787",
+      "author": "Phigros官方",
+      "avatar": "bili-img/avatar/0db4169f82399a5c.webp",
+      "kind": "动态·图文",
+      "text": "咕咕咕！2027“Phigros最喜爱的歌曲大赏”投票活动来了~\n参与就有机会赢取周边！\n快来为你喜欢的歌曲投票吧！详细请看下图——\n#Phigros# #Pigeon Games# #鸽游#\n",
+      "cover": "bili-img/cover/fa34c6fa35a68de4.webp",
+      "url": "https://t.bilibili.com/1285701898212474886",
+      "ts": "1798189200"
+    },
+    {
+      "id": "1285672793400147992",
+      "uid": "1340190821",
+      "author": "崩坏星穹铁道",
+      "avatar": "bili-img/avatar/0f01306058505549.webp",
+      "kind": "动态",
+      "text": "恭喜@37哈哈哈@极速闪电@落英百幻等10位同学中奖，已私信通知，详情请点击抽奖查看。",
+      "cover": "",
+      "url": "https://t.bilibili.com/1285672793400147992",
+      "ts": "1798182424"
+    },
+    {
+      "id": "1285639163781054465",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·视频",
+      "text": "正在记禄📹 | TYLOO 2026卓威极限之地 VLOG",
+      "cover": "bili-img/cover/443ea5bc11b5cc33.webp",
+      "url": "https://t.bilibili.com/1285639163781054465",
+      "ts": "1798174594",
+      "bvid": "BV1kySazKEVA",
+      "durSec": 841
+    },
     {
       "id": "1285439082745299012",
       "uid": "1340190821",
@@ -13,6 +61,41 @@
       "cover": "bili-img/cover/471a4eb7bef774bb.webp",
       "url": "https://t.bilibili.com/1285439082745299012",
       "ts": "1798128009"
+    },
+    {
+      "id": "1285338971358887975",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·视频",
+      "text": "【📹2026无畏之夜VLOG】",
+      "cover": "bili-img/cover/e3c5617a2d76109f.webp",
+      "url": "https://t.bilibili.com/1285338971358887975",
+      "ts": "1798104700",
+      "bvid": "BV1JqSxzmE6y",
+      "durSec": 90
+    },
+    {
+      "id": "1285328699917336611",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "这次的键盘好像哪里有点不一样🤔\n\n",
+      "cover": "bili-img/cover/e02d8a89cba4f6ef.webp",
+      "url": "https://t.bilibili.com/1285328699917336611",
+      "ts": "1798102308"
+    },
+    {
+      "id": "1285253503600558102",
+      "uid": "373076765",
+      "author": "TYLOO电子竞技俱乐部",
+      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
+      "kind": "动态·图文",
+      "text": "【杭州西湖TYLOO电子竞技俱乐部CS2分部人员变动公告】\n\n经俱乐部与选手本人充分沟通并协商一致，自即日起，杭州西湖TYLOO电子竞技俱乐部CS2分部选手 Jee 将由首发阵容调整至替补名单。\n\n感谢广大粉丝一直以来的关注与支持，也感谢 Jee 一路以来为队伍付出的努力与贡献。后续首发阵容相关安排，敬请关注俱乐部官方公告。\n",
+      "cover": "bili-img/cover/d2eb91202763b908.webp",
+      "url": "https://t.bilibili.com/1285253503600558102",
+      "ts": "1798084800"
     },
     {
       "id": "1285238041753944116",
@@ -35,6 +118,17 @@
       "cover": "",
       "url": "https://t.bilibili.com/1285223140392173572",
       "ts": "1798077731"
+    },
+    {
+      "id": "1284990741839347715",
+      "uid": "2127596945",
+      "author": "KARDS官方",
+      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
+      "kind": "动态·图文",
+      "text": "​圣诞气氛渐浓：相约KARDS，欢度假日",
+      "cover": "bili-img/cover/75faceffda64f7e7.webp",
+      "url": "https://t.bilibili.com/1284990741839347715",
+      "ts": "1798023621"
     },
     {
       "id": "1284990651661811735",
@@ -428,17 +522,6 @@
       "ts": "1797664023"
     },
     {
-      "id": "1283413539626680322",
-      "uid": "1340190821",
-      "author": "崩坏星穹铁道",
-      "avatar": "bili-img/avatar/0f01306058505549.webp",
-      "kind": "动态·图文",
-      "text": "#崩坏星穹铁道# #来自胶卷的旅客# #星穹铁道绝区零联动# 4.8版本「无名勋礼」更新 \n\n亲爱的开拓者：\n\n活动期间，开拓者可以在「无名勋礼」中，通过提升勋礼等级获取星轨通票、自塑尘脂、命运的足迹等奖励。\n解锁「无名客的荣勋」后，可立即获得星琼*680，提升勋礼等级可额外获得光锥碎忆*1、星轨专票*4、自选4星光锥、变量骰子*1、自塑尘脂*2、遗器残骸、通用命途材料「梦之珠泪」等奖励！\n若开拓者解锁「无名客的奖章」，除以上奖励外将立即提升10级勋礼等级，还可获得头像「艾莲•趣游」、头像「耀嘉音•趣游」、光锥碎忆*1、星琼*200、燃料奖励！\n\n▌开启时间\n2026/12/23 4.8版本更新后 - 2027/02/01 03:59\n",
-      "cover": "bili-img/cover/2cf8154fd8ee5142.webp",
-      "url": "https://t.bilibili.com/1283413539626680322",
-      "ts": "1797656400"
-    },
-    {
       "id": "1283398140030877718",
       "uid": "1636034895",
       "author": "绝区零",
@@ -553,19 +636,6 @@
       "ts": "1797574937"
     },
     {
-      "id": "1283043453072048144",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "（无文字内容）",
-      "cover": "bili-img/cover/f6ee7929968b2302.webp",
-      "url": "https://t.bilibili.com/1283043453072048144",
-      "ts": "1797570233",
-      "bvid": "BV19xU8z2Ezs",
-      "durSec": 9
-    },
-    {
       "id": "1283011530685677575",
       "uid": "2127596945",
       "author": "KARDS官方",
@@ -575,41 +645,6 @@
       "cover": "bili-img/cover/5640d228bc4fb276.webp",
       "url": "https://t.bilibili.com/1283011530685677575",
       "ts": "1797562800"
-    },
-    {
-      "id": "1282961779913130006",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "「杭州西湖 TYLOO CS2 分部赛事预告」\n\n🔴ZOWIE eXTREMESLAND Asia Open 2026\n\n🔴2026 年 12月 18 日 13:00 BO1\n\n🔴杭州西湖 TYLOO vs CW\n",
-      "cover": "bili-img/cover/78c07078c76699c1.webp",
-      "url": "https://t.bilibili.com/1282961779913130006",
-      "ts": "1797551217"
-    },
-    {
-      "id": "1282791823786377235",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·视频",
-      "text": "赛场风云禄｜横扫千军 所向披靡【ECL vs NEXVOID】",
-      "cover": "bili-img/cover/fa2c8d81e82485d9.webp",
-      "url": "https://t.bilibili.com/1282791823786377235",
-      "ts": "1797511646",
-      "bvid": "BV1e3mfzdEbm",
-      "durSec": 56
-    },
-    {
-      "id": "1282786107222654976",
-      "uid": "373076765",
-      "author": "TYLOO电子竞技俱乐部",
-      "avatar": "bili-img/avatar/eb49e3ffcf3bb316.webp",
-      "kind": "动态·图文",
-      "text": "「杭州西湖 TYLOO CS2 分部赛事预告」\n\n🔴ESL Challenger League Season 52 Asia-Pacific Finals\n\n🔴2026 年 12月 18 日 18:00 BO5\n\n🔴杭州西湖 TYLOO vs ex-Alter Ego\n",
-      "cover": "bili-img/cover/09d91f2610dd09da.webp",
-      "url": "https://t.bilibili.com/1282786107222654976",
-      "ts": "1797510315"
     },
     {
       "id": "1282403105608040453",
@@ -917,17 +952,6 @@
       "ts": "1796616000"
     },
     {
-      "id": "1278944465115938836",
-      "uid": "2127596945",
-      "author": "KARDS官方",
-      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
-      "kind": "动态",
-      "text": "今晚新卡见[超辉夜姬表情包_wink]",
-      "cover": "",
-      "url": "https://t.bilibili.com/1278944465115938836",
-      "ts": "1796615863"
-    },
-    {
       "id": "1278933469988126722",
       "uid": "1636034895",
       "author": "绝区零",
@@ -948,17 +972,6 @@
       "cover": "",
       "url": "https://t.bilibili.com/1278929604504977433",
       "ts": "1796612403"
-    },
-    {
-      "id": "1278729362398511109",
-      "uid": "2127596945",
-      "author": "KARDS官方",
-      "avatar": "bili-img/avatar/aa708d19586a18b1.webp",
-      "kind": "动态·图文",
-      "text": "​冬季版本“战火号召”新卡预览",
-      "cover": "bili-img/cover/496d19d9f344109d.webp",
-      "url": "https://t.bilibili.com/1278729362398511109",
-      "ts": "1796565780"
     },
     {
       "id": "1278205468751167576",
@@ -1113,19 +1126,6 @@
       "cover": "",
       "url": "https://t.bilibili.com/1254498082514534402",
       "ts": "1790923996"
-    },
-    {
-      "id": "1252350671874687129",
-      "uid": "414149787",
-      "author": "Phigros官方",
-      "avatar": "bili-img/avatar/0db4169f82399a5c.webp",
-      "kind": "动态·视频",
-      "text": "CICF x MankaLive音游区总宣信息公开！",
-      "cover": "bili-img/cover/e0aacd6204e1415b.webp",
-      "url": "https://t.bilibili.com/1252350671874687129",
-      "ts": "1790424013",
-      "bvid": "BV1ffhX6hErG",
-      "durSec": 86
     }
   ]
 }
